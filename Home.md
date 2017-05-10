@@ -6,4 +6,13 @@ This project uses two Arduinos with two nRF24L01 to achieve two way communicatio
 
 ## Circuit Diagram
 The circuit is shown below, it is a little messy but there are a lot of colors to make it easier to follow. Every radio will have the same circuit diagram with a default channel of 1.
+
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/ECE387%20Circuit%20Diagram.png)
+
+* Left button is connected to to analog pin A0
+* Middle button is connected to digital pin 3 (can be connected to 2 instead)
+* Right button is connected to digital pin 2 (can be connected to 3 instead)
+* The 595 8-bit shift register is connected to pins 0,1 and 5
+* The LED is connected to pin 6
+* The RF24 is connected to pins 7, 8, 11, 12 and 13
+* The speaker is connected to pins 9 and 10
