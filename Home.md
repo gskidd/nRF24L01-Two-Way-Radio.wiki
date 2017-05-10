@@ -1,0 +1,2 @@
+## Description
+This project uses two Arduinos with two nRF24L01 to achieve two way communication. Each Arduino has their own radio number in order to allow one to one communication. On each radio, there is a button that when pushed, allows the user to transmit to other Arduinos. There are two more buttons to the left of the transmission button that changes what channel the Radio is listening on. When the transmission button is pressed and the right channel is selected, the LED on the other Arduino should light up telling the user that a radio is transmitting on this channel.
