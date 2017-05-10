@@ -50,15 +50,31 @@ Allows the user to hear the audio input from other radios.
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/clio-emt-speaker.png)
 
 # Seven Segment Display
+Used to display which channel the Arduino is listening on
+* There are two different types which are common cathode and common anode, common cathode connects com pin to GND while the common Anode connects com pin to VCC
+* 220 ohm resistance with each LED
 
+Description of which LED is which is shown below
 
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/7-segment-LED-display-pinout-image.png)
+
 # 595 Shift Register
+Used to shift bit so less data pins can be used on the Arduino
+* 8 bit
+* Operates between 2 V to 6 V Qa, Qb, ... , Qh are pins where pins are shifted down
+* Pin 11 is SRCLK and is the latch pin  
+* Pin 12 is RCLK and is the clk that shifts bits
+* Pin 14 is SER  and is the data pin tat either reads a 1 or a 0
 
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/574px-SN74HC595-pinout.png)
 # Push Button
+The first button to the left is connected to the Analog pin A0 on the Arduino to tell the Arduino that the user wants to transmit. The middle button is used with the first interrupt to change the radio channel to 1. The right button is used with the second interrupt to change the radio channel to 2. Middle button is connected ti pin 2 of the Arduino and the right button is connected to pin 3 of the Arduino
 
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/00097-03-L.jpg)
 # LED 
+The LED is used to tell the user that there is a radio transmitting on there channel. If the LED is on, there is an imcoming transmission. If the LED is off, there no one is tranmitting on the radios channel.
+* Connected to Pin 6 on the Arduino
 
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/led.png)
+
+
