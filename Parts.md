@@ -40,10 +40,17 @@ Allows the user to talk into for the Arduino to process. This mic has a built in
 * AR pin is not used
 
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/1713-00.jpg)eaker
-# Speaker
 
+# Speaker
+Allows the user to hear the audio input from other radios. 
+* Sound output: 97 dB
+* Frequency: 800 - 10,000 Hz
+* Impedance: 8 Ohms
+* One pin is connected to pin 9 and the other to pin 10, whenever a transmission comes in, pin 9 is set to ground so a complete circuit is made, other pin reads filtered audio from the RF24  
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/clio-emt-speaker.png)
+
 # Seven Segment Display
+
 
 ![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/7-segment-LED-display-pinout-image.png)
 # 595 Shift Register
