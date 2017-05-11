@@ -1,6 +1,6 @@
-## Tab
-[Home](https://github.com/gskidd/nRF24L01-Two-Way-Radio/wiki)
-[Parts](https://github.com/gskidd/nRF24L01-Two-Way-Radio/wiki/Parts) 
+## Pages
+1. [Home](https://github.com/gskidd/nRF24L01-Two-Way-Radio/wiki) 
+2. [Parts](https://github.com/gskidd/nRF24L01-Two-Way-Radio/wiki/Parts) 
 
 
 ## Overview
