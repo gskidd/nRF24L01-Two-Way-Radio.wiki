@@ -55,7 +55,7 @@ Allows the user to hear the audio input from other radios.
 
 # Seven Segment Display
 Used to display which channel the Arduino is listening on
-* There are two different types which are common cathode and common anode, common cathode connects com pin to GND while the common Anode connects com pin to VCC
+* There are two different types which are common cathode and common anode, common cathode connects com pin to GND while the common Anode connects com pin to VCC (I used the common cathode one)
 * 220 ohm resistance with each LED
 
 Description of which LED is which is shown below
