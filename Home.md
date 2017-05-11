@@ -17,18 +17,31 @@ The circuit is shown below, it is a little messy but there are a lot of colors t
 * The RF24 is connected to pins 7, 8, 11, 12 and 13
 * The speaker is connected to pins 9 and 10
 
+## Code explanation
+### Audio Filtering
+This project uses the RF24 library along with RF24 Audio Library. I adopted code from the RF24 Audio library and added some of my own to expand the capabilities of what I could do. The rfAudio.begin() is important in getting transmitting and receiving audio signals. When this line is called, the program goes to library and then the library sets up the pipes and helping with transmitting and receiving.  
+![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/rfAudioBegin.PNG)
+
+### Main Loop
+The loop is where the switching between Radio Channels is carried out. The variable radioCom stores the value of what value the radio channel is set to. Inside the if statements is another if statement checking to see if the radio is still on the same radio channel. If it does not, the program set the channel to the value of radioCom and then sets the seven segment display to that channel. In the shiftout, there is a value at the end that says 6 or 91. Since I have a cathode cathode, the binary value to shift bits into the seven segment display is 6 (0000110 in binary) to get 1 and 91 (01011011 in binary) to get two. The code uses most significant bit first so for 91, the first bit that is shifed in is 0 first into g, then 1 and so on until all eight bits are shifted in.  
+![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/loopTwoWayRadio.PNG)
+
+### Interrupts
+The interrupts are used to set the comRadio valriable which determines which channel the radio will transmit and listen on. The interrupts are defined in the setup as pins 2 and 3 since I am using the Arduino Uno. They are set as interrupts with the attachInterrupt function and are set to change. When change is detected such as a button press to complete a circuit, the interrupt runs the function assigned to that 
+ 
+![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/Capture.PNG)
+![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/InterruptsTwoWayRadio.PNG)
+
 ## Video Demo
 Link to the demo video can be found
 [here](https://www.youtube.com/watch?v=jeXoxPUJ_J8&feature=youtu.be&ab_channel=GabrielSkidmore).
 
-In the video I made the mistake of taking a vertical video instead of a horizontal one so the video is a little narrow. What the video is showing is me pressing the channel buttons and watching the Arduinos change channels. When they were on the same channel, transmission was successful but when they were on different channels, there was nothing to hear the transmission.
+In the video I made the mistake of taking a vertical video instead of a horizontal one so the video is a little narrow. What the video is showing is me pressing the channel buttons and watching the Arduinos change channels. When they were on the same channel, transmission was successful but when they were on different channels, there was nothing to hear the transmission. 
 
-## Code explanation
-This project uses the RF24 library along with RF24 Audio Library. I adopted code from the RF24 Audio library and added some of my own to expand the capabilities of what I could do. The rfAudio.begin() is important in getting transmitting and receiving audio signals. When this line is called, the program goes to library and then the library sets up the pipes and helping with transmitting and receiving.  
-![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/rfAudioBegin.PNG)
+## Difficulties and Results
+One difficulty that I ran into was getting the radios to communicate continuously but after some time, the transmission and receiving would cut out. I believe this was due to the Arduino only having so much RAM and the cap was reached when the radio cut out. In the code, I tried to fix this by converting all the ints to shorts until I found out that Arduino treats them both the same. In the code, I try to limit the need for the RAM in using as much as I can for mostly radio transmission and receiving. Another problem that I ran into was not having debounced buttons. Since my buttons are not debounced, whenever they are clicked, several interrupts may get detected. I deal with this by having the buttons only setting a value where multiple interrupts wont effect it.
 
-The loop is where the switching between Radio Channels is carried out. The variable radioCom stores the value of what value the radio channel is set to. Inside the if statements is another if statement checking to see if the radio is still on the same radio channel. If it does not, the program set the channel to the value of radioCom and then sets the seven segment display to that channel. In the shiftout, there is a value at the end that says 6 or 91. Since I have a cathode cathode, the binary value to shift bits into the seven segment display is 6 (0000110 in binary) to get 1 and 91 (01011011 in binary) to get two. The code uses most significant bit first so for 91, the first bit that is shifed in is 0 first into g, then 1 and so on until all eight bits are shifted in.  
-![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/loopTwoWayRadio.PNG)
+The program runs perfectly in transmitting and receiving data for both radio an
 
-The interrupts are used to set the comRadio valriable which determines which channel the radio will transmit and listen on. The first interrupt is used to set 
-![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/InterruptsTwoWayRadio.PNG)
+
+
