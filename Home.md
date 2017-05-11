@@ -16,3 +16,6 @@ The circuit is shown below, it is a little messy but there are a lot of colors t
 * The LED is connected to pin 6
 * The RF24 is connected to pins 7, 8, 11, 12 and 13
 * The speaker is connected to pins 9 and 10
+
+## Video Demo
+Link to the video can be found here
