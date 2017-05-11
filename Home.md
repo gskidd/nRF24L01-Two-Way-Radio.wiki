@@ -21,4 +21,4 @@ The circuit is shown below, it is a little messy but there are a lot of colors t
 Link to the demo video can be found
 [here](https://www.youtube.com/watch?v=jeXoxPUJ_J8&feature=youtu.be&ab_channel=GabrielSkidmore).
 
-In the video I made the mistake of taking a vertical video instead of a horizontal one so the video is a little narrow. What the video is showing is me pressing the channel buttons and watching the Arduinos change channels. When they were on the same channel, transmission was successful but when they were on different channels, there was no transmission.
+In the video I made the mistake of taking a vertical video instead of a horizontal one so the video is a little narrow. What the video is showing is me pressing the channel buttons and watching the Arduinos change channels. When they were on the same channel, transmission was successful but when they were on different channels, there was nothing to hear the transmission.
