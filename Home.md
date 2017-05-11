@@ -1,3 +1,7 @@
+## Tab
+[Parts](https://github.com/gskidd/nRF24L01-Two-Way-Radio/wiki/Parts) 
+
+
 ## Overview
 My goal with this project was to get wireless audio communication between two Arduinos. The idea was to see if a RF24 can send audio transmission to another with as minimal noise as possible. In order to allow for different radio channels, two buttons where added to change change the channel so the user is not broadcasting to every radio. A seven segment display was added so the user would not have to open a serial monitor or guess what channel they were on.   
 
