@@ -24,3 +24,9 @@ Link to the demo video can be found
 In the video I made the mistake of taking a vertical video instead of a horizontal one so the video is a little narrow. What the video is showing is me pressing the channel buttons and watching the Arduinos change channels. When they were on the same channel, transmission was successful but when they were on different channels, there was nothing to hear the transmission.
 
 ## Code explanation
+This project uses the RF24 library along with RF24 Audio Library. I adopted code from the RF24 Audio library and added some of my own to expand the capabilities of what I could do. The rfAudio.begin() is important in getting transmitting and receiving audio signals. When this line is called, the program goes to library and then the library sets up the pipes and helping with transmitting and receiving.  
+![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/rfAudioBegin.PNG)
+
+The loop is where the switching between Radio Channels is carried out. The variable radioCom stores the value of what value the radio channel is set to. Inside the if statements is another if statement checking to see if the radio is still on the same radio channel. If it does not, the program set the channel to the value of radioCom and then sets the seven segment display to that channel. In the shiftout, there is a value at the end that says 6 or 91. Since I have a cathode 
+![](https://github.com/gskidd/nRF24L01-Two-Way-Radio/blob/master/Project%20Pictures/loopTwoWayRadio.PNG)
+
