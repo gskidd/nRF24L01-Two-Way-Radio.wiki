@@ -18,4 +18,5 @@ The circuit is shown below, it is a little messy but there are a lot of colors t
 * The speaker is connected to pins 9 and 10
 
 ## Video Demo
-Link to the video can be found here
+Link to the demo video can be found
+[here](https://www.youtube.com/watch?v=jeXoxPUJ_J8&feature=youtu.be&ab_channel=GabrielSkidmore)
