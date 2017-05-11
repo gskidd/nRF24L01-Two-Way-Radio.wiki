@@ -48,6 +48,12 @@ One difficulty that I ran into was getting the radios to communicate continuousl
 
 The program runs perfectly in transmitting and receiving data for both radios. The channel selection with interrupts, the shoft register and the seven segment display are my contributions to this libray. Figuring out which libraries were compatible took some time because of the number of RF24 libraries that are made. I also tried to see if I could have an Arduino that would know how many nodes connected to the channel but proved not poosible because it had to use the Rf24 that was also transmitting and receiving the audio. To fix this, I would have used a separate Arduino that only uses the Arduino RF24 Mesh library to see how many nodes are on the channel but I didn't have a third Arduino to use. 
 
+## Sources
 
+1. ManiacBug's RF24 libray: https://github.com/maniacbug/RF24
+2. TMRh20's RF24 Audio library:  https://github.com/TMRh20/RF24Audio
+3. All Library documentation: http://tmrh20.github.io/
+4. Optimized (2014) RF24 Lib Source Code: https://github.com/TMRh20/RF24
+5. Optimized (2014) RF24 Network Lib: https://github.com/TMRh20/RF24Network
 
 
